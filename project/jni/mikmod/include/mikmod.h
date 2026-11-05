@@ -85,7 +85,7 @@ typedef char CHAR;
 
 
 
-#if defined(__arch64__) || defined(__alpha)
+#if defined(__arch64__) || defined(__alpha) || defined(__aarch64__) || defined(__x86_64__) || defined(__LP64__)
 /* 64 bit architectures */
 
 typedef signed char     SBYTE;      /* 1 byte, signed */
